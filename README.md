@@ -1,16 +1,50 @@
-## Hi there 👋
 
-<!--
-**panphailin-n/panphailin-n** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h1 align="center">hello, i'm view ♡</h1>
+<h3 align="center">Digital Science & Technology Student</h3>
 
-Here are some ideas to get you started:
+<p align="center">
+  interested in data, people & the stories behind numbers.
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center">
+  ✦ Data Analytics · Business Intelligence · Customer Behavior ✦
+</p>
+
+---
+
+### ♡ a little about me
+
+- 🎓 Digital Science and Technology student
+- 📊 Interested in Data Analytics & Business Research
+- 🌱 Currently learning Python, SQL and Data Visualization
+- 🔎 Enjoy exploring data and discovering customer insights
+
+### ♡ tools & skills
+
+**Data Analysis**
+- Data Cleaning
+- Exploratory Data Analysis (EDA)
+- Data Visualization
+- RFM Analysis
+- Customer Segmentation
+- Association Rule Mining
+
+**Tools**
+- Python · Pandas · SQL (Basic)
+- Excel (Basic) · Google Colab · WEKA
+- VS Code · GitHub
+
+### ♡ featured projects
+
+- Retail Customer Segmentation & Churn Prediction
+- Mushroom Classification
+- Bank Marketing Analysis
+
+---
+
+<p align="center">
+  thanks for stopping by ♡
+</p>
+<p align="center">
+  <i>still learning, still growing.</i>
+</p>
