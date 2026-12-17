@@ -1,106 +1,86 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:171019,50:4b1837,100:171019&height=130&section=header&text=VIEW.exe&fontSize=55&fontColor=ff8fc9&animation=fadeIn&fontAlignY=50" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:160D18,50:35152B,100:6D2850&height=180&section=header&text=WELCOME%20TO%20MY%20WORLD&fontSize=32&fontColor=FFB6D9&fontAlignY=45&desc=I'm%20View%20%7C%20Data%20Analytics%20Enthusiast&descSize=13&descAlignY=68&descColor=F7DCEB" width="100%" />
 
-### ♡ DATA ANALYST IN TRAINING ♡
+<br/>
 
-`Digital Science & Technology Student`
+**Turning data into stories, patterns & possibilities.**
 
-*turning data into little discoveries.*
-
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Courier+Prime&size=16&duration=3000&pause=1000&color=FF8FC9&center=true&vCenter=true&width=435&lines=Welcome+to+my+little+data+world+%E2%99%A1;Learning+Python+%26+SQL;Exploring+data+and+finding+insights)](https://git.io/typing-svg)
+[![Profile](https://img.shields.io/badge/VIEW'S%20SPACE-1B101A?style=flat-square&labelColor=35152B&color=FF80B5)](https://github.com/panphailin-n)
+[![Data](https://img.shields.io/badge/DATA-ANALYTICS-FF80B5?style=flat-square&labelColor=1B101A)](https://github.com/panphailin-n)
 
 </div>
 
 ---
 
-## ♡ PLAYER PROFILE
+### 01 / ABOUT ME
 
-```text
-╭────────────────────────────────────╮
-│  PLAYER : VIEW                     │
-│  CLASS  : DATA EXPLORER             │
-│  LEVEL  : 02                       │
-│  STATUS : ALWAYS LEARNING          │
-╰────────────────────────────────────╯
-```
+Hi, I'm **View** — a Digital Science and Technology student at **Kasetsart University, Sriracha Campus**.
 
-- 🎓 Digital Science and Technology student
-- 📊 Interested in Data Analytics, Business Intelligence & Business Research
-- 🔍 Interested in customer behavior and data-driven insights
-- 🌱 Currently learning Python, SQL and Data Visualization
-- ♡ Learning something new, one dataset at a time.
+I'm interested in understanding people through data, exploring customer behavior, and turning information into useful insights.
 
----
+- Interested in Data Analytics & Business Intelligence
+- Enjoy exploring patterns and customer behavior
+- Currently building my skills through academic projects
+- Always learning, always experimenting.
 
-## ♡ SKILL INVENTORY
+### 02 / WHAT I WORK WITH
 
-**DATA ANALYSIS**
-<p>
-  <img src="https://img.shields.io/badge/Data_Cleaning-29182A?style=flat-square&logoColor=white" />
-  <img src="https://img.shields.io/badge/EDA-29182A?style=flat-square" />
-  <img src="https://img.shields.io/badge/Data_Visualization-29182A?style=flat-square" />
-  <img src="https://img.shields.io/badge/RFM_Analysis-29182A?style=flat-square" />
-  <img src="https://img.shields.io/badge/Customer_Segmentation-29182A?style=flat-square" />
-  <img src="https://img.shields.io/badge/Association_Rule_Mining-29182A?style=flat-square" />
-</p>
+**Data & Analysis**
 
-**PROGRAMMING & TOOLS**
+![Data Cleaning](https://img.shields.io/badge/Data_Cleaning-2A1724?style=flat-square&color=FFB6D9)
+![EDA](https://img.shields.io/badge/EDA-2A1724?style=flat-square&color=FFB6D9)
+![Data Visualization](https://img.shields.io/badge/Data_Visualization-2A1724?style=flat-square&color=FFB6D9)
+![RFM Analysis](https://img.shields.io/badge/RFM_Analysis-2A1724?style=flat-square&color=FFB6D9)
+![Customer Segmentation](https://img.shields.io/badge/Customer_Segmentation-2A1724?style=flat-square&color=FFB6D9)
+![Association Rule Mining](https://img.shields.io/badge/Association_Rule_Mining-2A1724?style=flat-square&color=FFB6D9)
 
-<p>
-  <img src="https://img.shields.io/badge/Python-FF8FC9?style=flat-square&logo=python&logoColor=171019" />
-  <img src="https://img.shields.io/badge/Pandas-FF8FC9?style=flat-square&logo=pandas&logoColor=171019" />
-  <img src="https://img.shields.io/badge/SQL_Basic-FF8FC9?style=flat-square&logo=mysql&logoColor=171019" />
-  <img src="https://img.shields.io/badge/Excel_Basic-FF8FC9?style=flat-square&logo=microsoftexcel&logoColor=171019" />
-  <img src="https://img.shields.io/badge/Google_Colab-FF8FC9?style=flat-square&logo=googlecolab&logoColor=171019" />
-  <img src="https://img.shields.io/badge/WEKA-FF8FC9?style=flat-square" />
-  <img src="https://img.shields.io/badge/VS_Code-FF8FC9?style=flat-square&logo=visualstudiocode&logoColor=171019" />
-  <img src="https://img.shields.io/badge/GitHub-FF8FC9?style=flat-square&logo=github&logoColor=171019" />
-</p>
+**Tools & Technologies**
 
----
+![Python](https://img.shields.io/badge/Python-1B101A?style=flat-square&logo=python&logoColor=FFB6D9)
+![Pandas](https://img.shields.io/badge/Pandas-1B101A?style=flat-square&logo=pandas&logoColor=FFB6D9)
+![SQL](https://img.shields.io/badge/SQL_Basic-1B101A?style=flat-square&logo=postgresql&logoColor=FFB6D9)
+![Excel](https://img.shields.io/badge/Excel_Basic-1B101A?style=flat-square&logo=microsoftexcel&logoColor=FFB6D9)
+![Google Colab](https://img.shields.io/badge/Google_Colab-1B101A?style=flat-square&logo=googlecolab&logoColor=FFB6D9)
+![WEKA](https://img.shields.io/badge/WEKA-1B101A?style=flat-square)
+![VS Code](https://img.shields.io/badge/VS_Code-1B101A?style=flat-square&logo=visualstudiocode&logoColor=FFB6D9)
+![GitHub](https://img.shields.io/badge/GitHub-1B101A?style=flat-square&logo=github&logoColor=FFB6D9)
 
-## ♡ QUEST LOG : FEATURED PROJECTS
+### 03 / SELECTED PROJECTS
 
-### 01. Retail Customer Segmentation & Churn Prediction
-`Python` `Pandas` `Machine Learning`
+**01 — Retail Customer Segmentation & Churn Prediction**
 
-- Analyzed online retail transaction data.
-- Applied RFM analysis to segment customers into 27 groups.
-- Developed a churn prediction model using Random Forest.
-- Explored customer behavior and retention insights.
+Customer behavior analysis using RFM segmentation and churn prediction.
 
-### 02. Mushroom Classification
-`Python` `Machine Learning` `Google Colab`
+- Analyzed the Online Retail dataset
+- Created 27 customer segments using RFM analysis
+- Applied Random Forest for churn prediction
 
-- Built a classification project to predict edible and poisonous mushrooms.
-- Explored dataset features and machine learning concepts.
+`Python` `Pandas` `RFM Analysis` `Random Forest`
 
-### 03. Bank Marketing Analysis
+**02 — Mushroom Classification**
+
+Explored dataset features to classify mushrooms into edible and poisonous categories.
+
+`Python` `Google Colab` `Classification`
+
+**03 — Bank Marketing Analysis**
+
+Explored the Bank Marketing dataset using data mining and classification techniques.
+
 `WEKA` `Data Mining`
 
-- Explored the Bank Marketing dataset.
-- Practiced data mining and classification techniques using WEKA.
+### 04 / CURRENTLY
 
----
-
-## ♡ GITHUB STATUS
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=panphailin-n&show_icons=true&theme=radical&bg_color=171019&title_color=ff8fc9&icon_color=ff8fc9&text_color=f5dce9&border_color=713653&hide_border=false" />
-
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=panphailin-n&layout=compact&theme=radical&bg_color=171019&title_color=ff8fc9&text_color=f5dce9&border_color=713653" />
-
-</div>
+Learning more about data analytics, improving my technical skills, and building projects one step at a time.
 
 ---
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:171019,50:4b1837,100:171019&height=80&section=footer&text=THANKS%20FOR%20VISITING%20%E2%99%A1&fontSize=18&fontColor=ff8fc9" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:6D2850,50:35152B,100:160D18&height=100&section=footer&text=THANKS%20FOR%20STOPPING%20BY&fontSize=17&fontColor=FFB6D9&fontAlignY=55" width="100%" />
 
-*still learning, still growing. ♡*
+**Made with curiosity by View ♡**
 
 </div>
